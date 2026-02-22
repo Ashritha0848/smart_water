@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartWater Monitor</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f9ff;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            width: 80%;
+        }
+
+        button {
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b7dda;
+        }
+
+        a {
+            display: block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💧 SmartWater Monitor</h1>
+
+    <form action="/add" method="post">
+        <label>Enter Today's Water Usage (Liters):</label><br>
+        <input type="number" step="0.1" name="liters" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <a href="/dashboard">View Dashboard</a>
+</div>
+
+</body>
+</html>
